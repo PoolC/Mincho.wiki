@@ -1,4 +1,4 @@
-# [Home](https://github.com/boostcamp-2020/Project01-B-User-Event-Collector/wiki)
+# [Home](https://github.com/PoolC/poolc-renewal-back/wiki)
 ### Product Backlog
 
  [🕸 Link]() 
@@ -24,7 +24,7 @@
     <summary>🌳 기획 및 설계 </summary>
 
 - [🕸 기능 목록]() 
-- [📖 DB]() 
+- [📖 DB](https://github.com/PoolC/poolc-renewal-back/wiki/DB-%EC%84%A4%EA%B3%84) 
 - [📄  API 설계]()
 </details>
 

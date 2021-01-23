@@ -23,7 +23,7 @@
 <details>
     <summary>🌳 기획 및 설계 </summary>
 
-- [🕸 기능 목록]() 
+- [🕸 기능 목록](https://drive.google.com/file/d/1P3quOfFiCZia3yihmUXoKLBug7k4eHUa/view?usp=sharing) 
 - [📖 DB](https://github.com/PoolC/poolc-renewal-back/wiki/DB-%EC%84%A4%EA%B3%84) 
 - [📄  API 설계]()
 </details>

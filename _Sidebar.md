@@ -42,7 +42,7 @@
 ### Ground Rule
  [📐 Common]()
 
- [🐱 Github]()
+ [🐱 Github](https://github.com/PoolC/poolc-renewal-back/wiki/GitHub-Rules)
 
 ---------------------------------------
 

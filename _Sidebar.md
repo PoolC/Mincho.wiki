@@ -6,17 +6,9 @@
 ---------------------------------------
 
 ### Progress
-<details>
-    <summary> 🗣 Daily Scrum </summary>
-
-- [Week1]()
-
-</details>
 
 <details>
     <summary>🧑🏻‍💻 회의록</summary>
-
-- [11월 16일]()
 
 </details>
 

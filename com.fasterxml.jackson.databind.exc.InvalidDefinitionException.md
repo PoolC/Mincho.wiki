@@ -1,4 +1,8 @@
 인수테스트 도중에 제목에 관련된 문제가 발생했다.
+***
+
+`com.fasterxml.jackson.databind.exc.InvalidDefinitionException: Cannot construct instance of `org.poolc.api.post.dto.PostResponse` (no Creators, like default constructor, exist): cannot deserialize from Object value (no delegate- or property-based Creator)
+ at [Source: (String)"{"postId":9,"memberUuid":"199c5333-967b-4589-96af-26b89b6d0ff0","memberName":"MEMBER_NAME3","title":"test1","body":"test1","createdAt":"2021-02-25T15:39:30.993021","comments":[],"commentCount":0}"; line: 1, column: 2]`
 ``` /post/dto/PostResponse.java
 @Getter
 public class PostResponse {
